@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uvx:*)",
+      "Bash(claude mcp list:*)",
+      "Bash(if not exist \"C:\\\\Users\\\\Scarlett\\\\week-2\\\\public\\\\images\" mkdir \"C:\\\\Users\\\\Scarlett\\\\week-2\\\\public\\\\images\")",
+      "mcp__nanobanana__generate_image",
+      "Bash(dir /s \"C:\\\\Users\\\\Scarlett\\\\week-2\")",
+      "Bash(dir:*)",
+      "Bash(start \"\" \"C:\\\\Users\\\\Scarlett\\\\week-2\\\\index.html\")",
+      "Bash(git init:*)",
+      "Bash(git lfs:*)",
+      "Bash(git add:*)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "nanobanana"
+  ]
+}

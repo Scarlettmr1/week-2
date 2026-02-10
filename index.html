@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lustre | Premium Makeup & Beauty</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">LUSTRE</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="brands.html">Brands</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Radiance</h1>
+            <p>Premium makeup and beauty products that celebrate your unique beauty. Experience luxury that feels as
+                good as it looks.</p>
+            <a href="brands.html" class="btn btn-primary">Explore Our Brands</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Lustre</h2>
+                <p>We bring together the world's finest beauty brands under one roof</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-image">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&q=80"
+                            alt="Premium Quality - Luxury makeup brushes and high-end cosmetics">
+                    </div>
+                    <h3>Premium Quality</h3>
+                    <p>Only the finest ingredients and formulations make it to our shelves.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-image">
+                        <img src="https://images.unsplash.com/photo-1650953352115-3e247e860a25?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="Cruelty Free - Natural vegan beauty products with botanical ingredients">
+                    </div>
+                    <h3>Cruelty Free</h3>
+                    <p>All our partner brands are committed to ethical, cruelty-free practices.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-image">
+                        <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=400&q=80"
+                            alt="Expert Guidance - Beauty consultant helping client choose products">
+                    </div>
+                    <h3>Expert Guidance</h3>
+                    <p>Our beauty consultants help you find your perfect products.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <section style="background-color: var(--bg-light);">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="public/images/about.jpg"
+                        alt="Diverse beauty - Woman with natural radiant skin representing inclusive beauty standards">
+                </div>
+                <div class="about-text">
+                    <h2>Redefining Beauty Standards</h2>
+                    <p>At Lustre, we believe that beauty is personal. Founded with a vision to make premium beauty
+                        accessible to everyone, we've curated a collection of brands that celebrate diversity and
+                        individuality.</p>
+                    <p>Our commitment goes beyond products. We're dedicated to sustainability, ethical sourcing, and
+                        empowering every person to feel confident in their own skin.</p>
+                    <a href="about.html" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Discover Your Signature Look?</h2>
+            <p>Book a consultation with our beauty experts and find products tailored just for you.</p>
+            <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">LUSTRE</a>
+                    <p>Premium makeup and beauty products that celebrate your unique beauty.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="brands.html">Our Brands</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Consultations</a></li>
+                        <li><a href="services.html">Makeup Artistry</a></li>
+                        <li><a href="services.html">Skincare Analysis</a></li>
+                        <li><a href="services.html">Bridal Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="contact.html">Get in Touch</a></li>
+                        <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                        <li><a href="mailto:hello@lustre.com">hello@lustre.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lustre Beauty. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        function toggleMenu() {
+            navLinks.classList.toggle('active');
+            menuToggle.classList.toggle('active');
+            document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+        }
+
+        // Close menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                menuToggle.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+        });
+
+        // Close menu on escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && navLinks.classList.contains('active')) {
+                toggleMenu();
+            }
+        });
+    </script>
+</body>
+
+</html>
